@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sip &amp; Co. — Drinks for Every Mood</title>
+  <meta name="description" content="Sip & Co. pours coffee, tea, bubble tea, smoothies, fresh juices, shakes, mocktails and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="logo">Sip<span>&amp;</span>Co.</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <button class="cart-btn" id="cartOpen" aria-label="Open order">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M7 4V2h10v2h3v2h-1.1l-1.7 14.2A2 2 0 0 1 15.2 22H8.8a2 2 0 0 1-2-1.8L5.1 6H4V4h3Zm.1 2 1.7 14h6.4l1.7-14H7.1Z"/></svg>
+        <span>Order</span>
+        <span class="badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Open daily · 7am – 10pm</p>
+          <h1>A drink for<br><em>every</em> mood.</h1>
+          <p class="lede">Over 40 drinks across eight bars under one roof — espresso, loose-leaf tea, bubble tea, cold-pressed juice, smoothies, shakes, mocktails and house-made sodas.</p>
+          <div class="hero-cta">
+            <a href="#menu" class="btn btn-primary">Explore the menu</a>
+            <a href="#visit" class="btn btn-ghost">Find us</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="bubble b1">☕</div>
+          <div class="bubble b2">🧋</div>
+          <div class="bubble b3">🍓</div>
+          <div class="bubble b4">🍋</div>
+          <div class="bubble b5">🥤</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="strip" aria-label="Highlights">
+      <div class="wrap strip-inner">
+        <div><strong>40+</strong><span>drinks</span></div>
+        <div><strong>8</strong><span>categories</span></div>
+        <div><strong>100%</strong><span>real fruit</span></div>
+        <div><strong>Oat · Soy · Almond</strong><span>milk swaps, free</span></div>
+      </div>
+    </section>
+
+    <section id="menu" class="menu">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>The Menu</h2>
+          <p>Pick a category, or search for your favourite.</p>
+        </div>
+
+        <div class="menu-tools">
+          <div class="chips" id="chips" role="tablist" aria-label="Drink categories"></div>
+          <label class="search">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg>
+            <input type="search" id="search" placeholder="Search drinks…" aria-label="Search drinks">
+          </label>
+        </div>
+
+        <div class="filters">
+          <label><input type="checkbox" id="fCold"> Iced / cold only</label>
+          <label><input type="checkbox" id="fHot"> Hot only</label>
+          <label><input type="checkbox" id="fVegan"> Vegan</label>
+          <label><input type="checkbox" id="fCaffeine"> Caffeine-free</label>
+        </div>
+
+        <div class="grid" id="grid"></div>
+        <p class="empty" id="empty" hidden>No drinks match that — try another search.</p>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="wrap about-inner">
+        <div>
+          <h2>Made to order, never from a mix.</h2>
+          <p>We started Sip &amp; Co. because choosing between a coffee shop, a juice bar and a tea house felt like a silly problem. So we built all three — plus a bubble tea counter, a soda fountain and a shake bar — under one roof.</p>
+          <p>Our beans are roasted weekly, our tea is loose-leaf, our juices are pressed every morning, and our syrups are cooked in-house.</p>
+        </div>
+        <ul class="values">
+          <li><span>🌱</span><div><strong>Plant-friendly</strong><p>Every milk drink can be made with oat, soy or almond at no extra charge.</p></div></li>
+          <li><span>🍊</span><div><strong>Real fruit</strong><p>No concentrates. Juices and smoothies are pressed and blended fresh.</p></div></li>
+          <li><span>🎛️</span><div><strong>Your way</strong><p>Adjust sweetness, ice and size on any drink — just ask.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="visit" class="visit">
+      <div class="wrap visit-inner">
+        <div class="card">
+          <h3>Hours</h3>
+          <dl class="hours">
+            <dt>Mon – Thu</dt><dd>7:00am – 9:00pm</dd>
+            <dt>Fri – Sat</dt><dd>7:00am – 11:00pm</dd>
+            <dt>Sunday</dt><dd>8:00am – 8:00pm</dd>
+          </dl>
+          <p class="open-now" id="openNow"></p>
+        </div>
+        <div class="card">
+          <h3>Find us</h3>
+          <p>123 Main Street<br>Your City</p>
+          <p><a href="tel:+10000000000">(000) 000-0000</a><br><a href="mailto:hello@example.com">hello@example.com</a></p>
+        </div>
+        <div class="card">
+          <h3>Get the news</h3>
+          <p>New seasonal drinks, first.</p>
+          <form class="newsletter" id="newsletter">
+            <input type="email" required placeholder="you@email.com" aria-label="Email address">
+            <button class="btn btn-primary" type="submit">Join</button>
+          </form>
+          <p class="form-msg" id="newsMsg" role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span class="logo">Sip<span>&amp;</span>Co.</span>
+      <p>© <span id="year"></span> Sip &amp; Co. All drinks made with care.</p>
+    </div>
+  </footer>
+
+  <!-- Order drawer -->
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" aria-label="Your order" aria-hidden="true">
+    <div class="drawer-head">
+      <h3>Your order</h3>
+      <button class="icon-btn" id="cartClose" aria-label="Close order">✕</button>
+    </div>
+    <ul class="cart-list" id="cartList"></ul>
+    <p class="cart-empty" id="cartEmpty">Nothing here yet. Add a drink from the menu!</p>
+    <div class="drawer-foot">
+      <div class="total"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+      <button class="btn btn-primary btn-block" id="checkout" disabled>Place order for pickup</button>
+    </div>
+  </aside>
+
+  <!-- Customize modal -->
+  <dialog class="modal" id="modal">
+    <form method="dialog" id="modalForm">
+      <div class="modal-hero" id="mHero"></div>
+      <div class="modal-body">
+        <h3 id="mName"></h3>
+        <p id="mDesc" class="muted"></p>
+        <fieldset>
+          <legend>Size</legend>
+          <div class="seg" id="mSize"></div>
+        </fieldset>
+        <fieldset id="mMilkSet">
+          <legend>Milk</legend>
+          <div class="seg" id="mMilk"></div>
+        </fieldset>
+        <fieldset id="mSweetSet">
+          <legend>Sweetness</legend>
+          <div class="seg" id="mSweet"></div>
+        </fieldset>
+        <div class="modal-actions">
+          <button value="cancel" class="btn btn-ghost" formnovalidate>Cancel</button>
+          <button value="add" class="btn btn-primary" id="mAdd">Add</button>
+        </div>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
